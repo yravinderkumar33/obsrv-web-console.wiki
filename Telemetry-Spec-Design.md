@@ -63,8 +63,7 @@ All events have unique event codes i.e., (IDs).
 {
   "edata": {
     "id": "Required. Resource (button, screen, page, etc) id on which the interaction happened",
-    "type": "Required. Type of interaction CLICK, TOUCH,DRAG,DROP,PINCH",
-    "ver": "1.0.0"
+    "type": "Required. Type of interaction CLICK, TOUCH,DRAG,DROP,PINCH"
   }
 }
 
