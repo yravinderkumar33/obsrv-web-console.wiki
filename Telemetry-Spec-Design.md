@@ -97,7 +97,7 @@ All events have unique event codes i.e., (IDs).
   "edata": {
     "type": "Required. app, session",
     "duration": "Optional. Time taken to initialize/start",
-    "pageid": "Optional. Page/Stage id where the start has happened."
+    "pageid": "Optional. Page/Stage id where the start/end has happened."
   }
 }
 
