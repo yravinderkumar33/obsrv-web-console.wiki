@@ -80,11 +80,15 @@ All events have unique event codes i.e., (IDs).
     "state": "Optional: Current State",
     "prevstate": "Optional: Previous State",
     "props": [
-      "Required: Updated Properties"
-    ]
+      {
+        "property": "",
+        "ov": "",
+        "nv": ""
+      }
+    ],
+    "transitionTime": 0.058
   }
 }
-
 ```
 
 ### Session Start, End
