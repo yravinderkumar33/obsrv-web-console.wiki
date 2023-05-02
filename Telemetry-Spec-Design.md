@@ -86,7 +86,7 @@ All events have unique event codes i.e., (IDs).
     "transition": {
       "fromState": "",
       "toState": "",
-      "timeInterval": "",
+      "timeUnit": "",
       "duration": ""
     }
   }
