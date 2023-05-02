@@ -85,7 +85,12 @@ All events have unique event codes i.e., (IDs).
         "nv": ""
       }
     ],
-    "transitionTime": 0.058
+    "transitionTime": "transition": {
+   "fromState": "",
+   "toState": "",
+   "duration": ,
+   "timeInterval": "" // second, minute, hour, day
+}
   }
 }
 ```
