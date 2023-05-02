@@ -76,6 +76,7 @@ All events have unique event codes i.e., (IDs).
 
 {
   "edata": {
+    "action": "Required, Example - add_transformation",
     "state": "Optional: Current State",
     "prevstate": "Optional: Previous State",
     "props": [
