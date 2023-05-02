@@ -101,8 +101,8 @@ All events have unique event codes i.e., (IDs).
 
 ### Actions Examples
 
-* Dataset (create, add transformation) -> dataset:create:add:transformation
-* Dataset (edit, delete transformation) -> dataset:edit:delete:transformation
+* Dataset (create, add transformation) -> dataset_create_add_transformation
+* Dataset (edit, delete transformation) -> dataset_edit_delete_transformation
 
 ### Page ID Example
 
