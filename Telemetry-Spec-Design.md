@@ -39,6 +39,11 @@ All events follow a common data structure, though the event data structure (“e
 
 ```
 
+**Note**:
+
+All events have the same structure with only difference in edata structures.
+All events have unique event codes i.e., (IDs).
+
 ### Impression
 
 ```json
