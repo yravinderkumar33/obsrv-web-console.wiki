@@ -1,1 +1,96 @@
-Welcome to the obsrv-web-console wiki!
+### Telemetry Event Types
+
+* Start, End
+* Interact
+* Impression
+* Audit
+
+
+### Telemetry Event Structure 
+
+All events follow a common data structure, though the event data structure (“edata”) differs for each event. The complete data structure is as follows:
+
+```json
+
+{
+  "eid": "Required: Event_type",
+  "ets": "Required: Epoch timestamp of event",
+  "ver": "Required: Version of the event data structure",
+  "mid": "Required: Unique message ID",
+  "actor": {
+    "id": "Required: id of the actor",
+    "type": "Required: User, System etc"
+  },
+  "context": {
+    "pdata": { //optional
+      "id": "Required: unique id assigned to that component which produced the data",
+      "ver": "Optional: version of the build"
+    },
+    "env": "Required: which env create the event",
+    "sid": "Required: session id"
+  },
+  "object": { // optional
+    "id": "Required. Id of the object",
+    "type": " Required. Type of the object. Example - Dataset, MasterDataset, Metric etc",
+    "ver": "Optional. version of the object Ex - 1.0.0"
+  },
+  "edata": {}
+}
+
+```
+
+### Impression
+
+```json
+{
+  "edata": {
+    "type": "Required. Impression type (list, detail, view, edit, workflow, search)",
+    "subtype": "Optional. Additional subtype. 'Paginate', 'Scroll'",
+    "pageid": "Required: Unique page id",
+    "uri": "Required. Relative URL of the content"
+  }
+}
+```
+
+### Interact
+
+```json
+{
+  "edata": {
+    "id": "Required. Resource (button, screen, page, etc) id on which the interaction happened",
+    "type": "Required. Type of interaction CLICK, TOUCH,DRAG,DROP,PINCH",
+    "ver": "1.0.0"
+  }
+}
+
+```
+
+### Audit
+
+```json
+
+{
+  "edata": {
+    "state": "Optional: Current State",
+    "prevstate": "Optional: Previous State",
+    "props": [
+      "Required: Updated Properties"
+    ]
+  }
+}
+
+```
+
+### Session Start, End
+
+```json
+{
+  "edata": {
+    "type": "Required. app, session",
+    "duration": "Optional. Time taken to initialize/start",
+    "pageid": "Optional. Page/Stage id where the start has happened."
+  }
+}
+
+```
+
