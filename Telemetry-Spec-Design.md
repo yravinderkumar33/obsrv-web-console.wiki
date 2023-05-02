@@ -115,28 +115,25 @@ dataset (edit) | add transformationadd denormdelete transformationdelete denormp
 
 ```json
 {
-   home: {
-       home: "home"
-   },
-   metrics: {
-       infra: "metrics:infra",
-       api: "metrics:api",
-       ingestion: "metrics:ingestion",
-       processing: "metrics:processing",
-       storage: "metrics:storage"
-   },
-   dataset: {
-       create: "dataset:create",
-       edit: "dataset:edit"
-
-
-   },
-   masterDataset: {
-       create: "masterDataset:create",
-       edit: "masterDataset:edit"
-   }
+  "home": {
+    "home": "home"
+  },
+  "metrics": {
+    "infra": "metrics:infra",
+    "api": "metrics:api",
+    "ingestion": "metrics:ingestion",
+    "processing": "metrics:processing",
+    "storage": "metrics:storage"
+  },
+  "dataset": {
+    "create": "dataset:create",
+    "edit": "dataset:edit"
+  },
+  "masterDataset": {
+    "create": "masterDataset:create",
+    "edit": "masterDataset:edit"
+  }
 }
-
 ```
 
 
