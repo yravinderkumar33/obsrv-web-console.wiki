@@ -72,12 +72,10 @@ All events have unique event codes i.e., (IDs).
 ### Audit
 
 ```json
-
 {
   "edata": {
     "action": "Required, Example - add_transformation",
     "state": "Optional: Current State",
-    "prevstate": "Optional: Previous State",
     "props": [
       {
         "property": "",
@@ -85,12 +83,11 @@ All events have unique event codes i.e., (IDs).
         "nv": ""
       }
     ],
-    "transitionTime": "transition": {
-   "fromState": "",
-   "toState": "",
-   "duration": ,
-   "timeInterval": "" // second, minute, hour, day
-}
+    "transition": {
+      "fromState": "",
+      "toState": "",
+      "timeInterval": ""
+    }
   }
 }
 ```
