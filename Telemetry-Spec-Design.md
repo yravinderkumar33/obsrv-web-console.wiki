@@ -99,3 +99,14 @@ All events have unique event codes i.e., (IDs).
 
 ```
 
+<b id="docs-internal-guid-629d3862-7fff-8909-d522-ae5768a97a94" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+
+Entity | Actions | Type / id for Edata
+-- | -- | --
+chart/report | filter | "chart:filter"
+alert | contact supportresolve | "alert:contactSupport""alert:resolve"
+dataset (create) | add transformationadd denormdelete transformationdelete denormpublishetc | "dataset:create:add:transformation""dataset:create:add:denorm""dataset:create:delete:transformation""dataset:create:delete:denorm""dataset:create:publish"
+dataset (edit) | add transformationadd denormdelete transformationdelete denormpublishetc | "dataset:edit:add:transformation""dataset:edit:add:denorm""dataset:edit:delete:transformation""dataset:edit:delete:denorm""dataset:edit:publish"etc
+
+</div></b>
+
